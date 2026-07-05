@@ -1,0 +1,68 @@
+[
+  {
+    "study_path": "Dr Sudhir_LS Spine\\EXTRACTED\\1.2.156.112605.158716359694426.260505053926.2.15220.12760",
+    "patient_id": "DHPV26050015",
+    "series_desc": "t1_fse_sag_D",
+    "modality": "MR",
+    "can_run_inference": false,
+    "quality_tier": "Stop",
+    "stop_reason": "Error: TR Outside Accepted Range (2500\u20134500 ms). Value: 600.0 ms",
+    "dicom_params": {
+      "modality": "MR",
+      "manufacturer": "UIH",
+      "scanner_model": "uMR  580",
+      "body_part": "SPINE",
+      "TR_ms": 600.0,
+      "TE_ms": 7.86,
+      "slice_thickness_mm": 3.5,
+      "spacing_between_mm": 3.8499999,
+      "nex": 1.5,
+      "rows": 540,
+      "columns": 432,
+      "window_center": 926.0,
+      "window_width": 1850.0,
+      "pixel_spacing": "['0.555555582', '0.555555582']",
+      "scanning_sequence": "SE",
+      "sequence_name": "fse",
+      "mra_type": "2D"
+    },
+    "levels": [
+      {
+        "level": 2,
+        "name": "DICOM Validation",
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "info": {
+          "total_files": "301",
+          "readable_files": "20",
+          "missing_tags": "[]",
+          "patient_id": "DHPV26050015",
+          "series_desc": "t1_fse_tra_D"
+        }
+      },
+      {
+        "level": 3,
+        "name": "MRI Acquisition Parameter Validation",
+        "passed": false,
+        "errors": [
+          "Error: TR Outside Accepted Range (2500\u20134500 ms). Value: 600.0 ms",
+          "Error: TE Outside Accepted Range (70\u2013140 ms). Value: 7.86 ms"
+        ],
+        "warnings": [
+          "Warning: NEX Outside Recommended Range (2.0\u2013999 ). Value: 1.5 ",
+          "Matrix 432 > 320 \u2014 may require resampling before inference"
+        ],
+        "info": {
+          "TR": "600.0",
+          "TE": "7.86",
+          "SliceThickness": "3.5",
+          "Gap": "9.999997142857138",
+          "NEX": "1.5",
+          "Matrix": "432",
+          "quality_tier": "Stop"
+        }
+      }
+    ]
+  }
+]

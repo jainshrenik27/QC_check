@@ -1,0 +1,66 @@
+[
+  {
+    "study_path": "Dr Sudhir_LS Spine\\EXTRACTED\\1.2.156.112605.158716359694426.260505053926.2.15220.12760",
+    "patient_id": "DHPV26050015",
+    "series_desc": "t1_fse_sag_D",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] TR outside accepted range (2500-4500ms). Value: 600.0ms",
+      "[Metadata] TE outside accepted range (70-140ms). Value: 7.86ms",
+      "[Pixel] Image Quality Below Acceptable Threshold \u2014 composite blur score 20.9/100 (threshold: 40.0)"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "TR outside accepted range (2500-4500ms). Value: 600.0ms",
+        "TE outside accepted range (70-140ms). Value: 7.86ms"
+      ],
+      "warnings": [
+        "NEX outside recommended range (2.0-999). Value: 1.5",
+        "Matrix 432 > 320 \u2014 may require resampling",
+        "Series description 't1_fse_sag_d' does not indicate T2 sequence"
+      ]
+    },
+    "pixel_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "score": 20.9,
+      "errors": [
+        "Image Quality Below Acceptable Threshold \u2014 composite blur score 20.9/100 (threshold: 40.0)"
+      ],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "UIH",
+      "scanner_model": "uMR  580",
+      "body_part": "SPINE",
+      "TR_ms": 600.0,
+      "TE_ms": 7.86,
+      "slice_thickness_mm": 3.5,
+      "spacing_between_mm": 3.8499999,
+      "nex": 1.5,
+      "rows": 540,
+      "columns": 432,
+      "window_center": 926.0,
+      "window_width": 1850.0,
+      "pixel_spacing": "['0.555555582', '0.555555582']",
+      "scanning_sequence": "SE",
+      "sequence_name": "fse",
+      "is_t2": false,
+      "is_sagittal": true,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 263.8,
+      "mean_fft_ratio": 0.621,
+      "mean_fwhm": 27.96,
+      "mean_efc": 1.0,
+      "mean_fber": 149.5,
+      "blur_score": 20.9,
+      "samples_checked": 10,
+      "unreadable_files": 0
+    }
+  }
+]

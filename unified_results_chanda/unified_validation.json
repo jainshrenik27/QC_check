@@ -1,0 +1,1057 @@
+[
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.177587828.0749994902",
+    "patient_id": "638315406",
+    "series_desc": "AI report",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] TR outside accepted range (2500-4500ms). Value: 1850.0ms",
+      "[Metadata] TE outside accepted range (70-140ms). Value: 26.448ms",
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 0.5"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "TR outside accepted range (2500-4500ms). Value: 1850.0ms",
+        "TE outside accepted range (70-140ms). Value: 26.448ms",
+        "NEX outside accepted range (1.5-999). Value: 0.5"
+      ],
+      "warnings": [
+        "Gap outside recommended range (0-10%). Value: 20.0%",
+        "Matrix 2550 > 320 \u2014 may require resampling",
+        "Series description 'ai report' does not indicate T2 sequence"
+      ]
+    },
+    "pixel_gate": {
+      "passed": true,
+      "tier": "Good",
+      "score": NaN,
+      "errors": [],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 1850.0,
+      "TE_ms": 26.448,
+      "slice_thickness_mm": 5.0,
+      "spacing_between_mm": 6.0,
+      "nex": 0.5,
+      "rows": 3300,
+      "columns": 2550,
+      "window_center": 128.0,
+      "window_width": 256.0,
+      "pixel_spacing": "['0.7324', '0.7324']",
+      "scanning_sequence": "['SE', 'IR']",
+      "sequence_name": "",
+      "is_t2": false,
+      "is_sagittal": false,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 453.7,
+      "mean_fft_ratio": NaN,
+      "mean_fwhm": NaN,
+      "mean_efc": NaN,
+      "mean_fber": NaN,
+      "blur_score": NaN,
+      "samples_checked": 3,
+      "unreadable_files": 3
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.177587828.1153939524",
+    "patient_id": "638315406",
+    "series_desc": "AI MR Ax T2 FSE",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 1.0"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "NEX outside accepted range (1.5-999). Value: 1.0"
+      ],
+      "warnings": [
+        "TE outside recommended range (100-120ms). Value: 139.008ms",
+        "Gap outside recommended range (0-10%). Value: 25.0%",
+        "Matrix 1024 > 320 \u2014 may require resampling"
+      ]
+    },
+    "pixel_gate": {
+      "passed": true,
+      "tier": "Good",
+      "score": NaN,
+      "errors": [],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 3000.0,
+      "TE_ms": 139.008,
+      "slice_thickness_mm": 4.0,
+      "spacing_between_mm": 5.0,
+      "nex": 1.0,
+      "rows": 1024,
+      "columns": 1024,
+      "window_center": 128.0,
+      "window_width": 256.0,
+      "pixel_spacing": "['0.2148', '0.2148']",
+      "scanning_sequence": "SE",
+      "sequence_name": "",
+      "is_t2": true,
+      "is_sagittal": false,
+      "is_axial": true
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 99.2,
+      "mean_fft_ratio": NaN,
+      "mean_fwhm": NaN,
+      "mean_efc": NaN,
+      "mean_fber": NaN,
+      "blur_score": NaN,
+      "samples_checked": 10,
+      "unreadable_files": 10
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.177587828.2734537938",
+    "patient_id": "638315406",
+    "series_desc": "AI report",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] TR outside accepted range (2500-4500ms). Value: 1850.0ms",
+      "[Metadata] TE outside accepted range (70-140ms). Value: 26.448ms",
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 0.5"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "TR outside accepted range (2500-4500ms). Value: 1850.0ms",
+        "TE outside accepted range (70-140ms). Value: 26.448ms",
+        "NEX outside accepted range (1.5-999). Value: 0.5"
+      ],
+      "warnings": [
+        "Gap outside recommended range (0-10%). Value: 20.0%",
+        "Matrix 2550 > 320 \u2014 may require resampling",
+        "Series description 'ai report' does not indicate T2 sequence"
+      ]
+    },
+    "pixel_gate": {
+      "passed": true,
+      "tier": "Good",
+      "score": NaN,
+      "errors": [],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 1850.0,
+      "TE_ms": 26.448,
+      "slice_thickness_mm": 5.0,
+      "spacing_between_mm": 6.0,
+      "nex": 0.5,
+      "rows": 3300,
+      "columns": 2550,
+      "window_center": 128.0,
+      "window_width": 256.0,
+      "pixel_spacing": "['0.7324', '0.7324']",
+      "scanning_sequence": "['SE', 'IR']",
+      "sequence_name": "",
+      "is_t2": false,
+      "is_sagittal": false,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 453.7,
+      "mean_fft_ratio": NaN,
+      "mean_fwhm": NaN,
+      "mean_efc": NaN,
+      "mean_fber": NaN,
+      "blur_score": NaN,
+      "samples_checked": 3,
+      "unreadable_files": 3
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.177587828.3796610236",
+    "patient_id": "638315406",
+    "series_desc": "AI MR Ax T2 FSE",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 1.0"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "NEX outside accepted range (1.5-999). Value: 1.0"
+      ],
+      "warnings": [
+        "TE outside recommended range (100-120ms). Value: 139.008ms",
+        "Gap outside recommended range (0-10%). Value: 25.0%",
+        "Matrix 1024 > 320 \u2014 may require resampling"
+      ]
+    },
+    "pixel_gate": {
+      "passed": true,
+      "tier": "Good",
+      "score": NaN,
+      "errors": [],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 3000.0,
+      "TE_ms": 139.008,
+      "slice_thickness_mm": 4.0,
+      "spacing_between_mm": 5.0,
+      "nex": 1.0,
+      "rows": 1024,
+      "columns": 1024,
+      "window_center": 128.0,
+      "window_width": 256.0,
+      "pixel_spacing": "['0.2148', '0.2148']",
+      "scanning_sequence": "SE",
+      "sequence_name": "",
+      "is_t2": true,
+      "is_sagittal": false,
+      "is_axial": true
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 40.9,
+      "mean_fft_ratio": NaN,
+      "mean_fwhm": NaN,
+      "mean_efc": NaN,
+      "mean_fber": NaN,
+      "blur_score": NaN,
+      "samples_checked": 10,
+      "unreadable_files": 10
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.177587828.3836006599",
+    "patient_id": "638315406",
+    "series_desc": "AI MR Sag T2 frFSE",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 1.0"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "NEX outside accepted range (1.5-999). Value: 1.0"
+      ],
+      "warnings": [
+        "TR outside recommended range (3000-4000ms). Value: 2500.0ms",
+        "TE outside recommended range (100-120ms). Value: 125.116ms",
+        "Gap outside recommended range (0-10%). Value: 20.0%",
+        "Matrix 512 > 320 \u2014 may require resampling"
+      ]
+    },
+    "pixel_gate": {
+      "passed": true,
+      "tier": "Good",
+      "score": NaN,
+      "errors": [],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 2500.0,
+      "TE_ms": 125.116,
+      "slice_thickness_mm": 5.0,
+      "spacing_between_mm": 6.0,
+      "nex": 1.0,
+      "rows": 512,
+      "columns": 512,
+      "window_center": 128.0,
+      "window_width": 256.0,
+      "pixel_spacing": "['0.7324', '0.7324']",
+      "scanning_sequence": "SE",
+      "sequence_name": "",
+      "is_t2": true,
+      "is_sagittal": true,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 516.9,
+      "mean_fft_ratio": NaN,
+      "mean_fwhm": NaN,
+      "mean_efc": NaN,
+      "mean_fber": NaN,
+      "blur_score": NaN,
+      "samples_checked": 10,
+      "unreadable_files": 10
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.177587828.4358773368",
+    "patient_id": "638315406",
+    "series_desc": "AI MR Sag T2 frFSE",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 1.0"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "NEX outside accepted range (1.5-999). Value: 1.0"
+      ],
+      "warnings": [
+        "TR outside recommended range (3000-4000ms). Value: 2500.0ms",
+        "TE outside recommended range (100-120ms). Value: 125.116ms",
+        "Gap outside recommended range (0-10%). Value: 20.0%",
+        "Matrix 512 > 320 \u2014 may require resampling"
+      ]
+    },
+    "pixel_gate": {
+      "passed": true,
+      "tier": "Good",
+      "score": NaN,
+      "errors": [],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 2500.0,
+      "TE_ms": 125.116,
+      "slice_thickness_mm": 5.0,
+      "spacing_between_mm": 6.0,
+      "nex": 1.0,
+      "rows": 512,
+      "columns": 512,
+      "window_center": 128.0,
+      "window_width": 256.0,
+      "pixel_spacing": "['0.7324', '0.7324']",
+      "scanning_sequence": "SE",
+      "sequence_name": "",
+      "is_t2": true,
+      "is_sagittal": true,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 516.9,
+      "mean_fft_ratio": NaN,
+      "mean_fwhm": NaN,
+      "mean_efc": NaN,
+      "mean_fber": NaN,
+      "blur_score": NaN,
+      "samples_checked": 10,
+      "unreadable_files": 10
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.177587828.6201660279",
+    "patient_id": "638315406",
+    "series_desc": "AI report",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] TR outside accepted range (2500-4500ms). Value: 1850.0ms",
+      "[Metadata] TE outside accepted range (70-140ms). Value: 26.448ms",
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 0.5"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "TR outside accepted range (2500-4500ms). Value: 1850.0ms",
+        "TE outside accepted range (70-140ms). Value: 26.448ms",
+        "NEX outside accepted range (1.5-999). Value: 0.5"
+      ],
+      "warnings": [
+        "Gap outside recommended range (0-10%). Value: 20.0%",
+        "Matrix 2550 > 320 \u2014 may require resampling",
+        "Series description 'ai report' does not indicate T2 sequence"
+      ]
+    },
+    "pixel_gate": {
+      "passed": true,
+      "tier": "Good",
+      "score": NaN,
+      "errors": [],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 1850.0,
+      "TE_ms": 26.448,
+      "slice_thickness_mm": 5.0,
+      "spacing_between_mm": 6.0,
+      "nex": 0.5,
+      "rows": 3300,
+      "columns": 2550,
+      "window_center": 128.0,
+      "window_width": 256.0,
+      "pixel_spacing": "['0.7324', '0.7324']",
+      "scanning_sequence": "['SE', 'IR']",
+      "sequence_name": "",
+      "is_t2": false,
+      "is_sagittal": false,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 453.7,
+      "mean_fft_ratio": NaN,
+      "mean_fwhm": NaN,
+      "mean_efc": NaN,
+      "mean_fber": NaN,
+      "blur_score": NaN,
+      "samples_checked": 3,
+      "unreadable_files": 3
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.177587828.7463690226",
+    "patient_id": "638315406",
+    "series_desc": "AI MR Ax T2 FSE",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 1.0"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "NEX outside accepted range (1.5-999). Value: 1.0"
+      ],
+      "warnings": [
+        "TE outside recommended range (100-120ms). Value: 139.008ms",
+        "Gap outside recommended range (0-10%). Value: 25.0%",
+        "Matrix 1024 > 320 \u2014 may require resampling"
+      ]
+    },
+    "pixel_gate": {
+      "passed": true,
+      "tier": "Good",
+      "score": NaN,
+      "errors": [],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 3000.0,
+      "TE_ms": 139.008,
+      "slice_thickness_mm": 4.0,
+      "spacing_between_mm": 5.0,
+      "nex": 1.0,
+      "rows": 1024,
+      "columns": 1024,
+      "window_center": 128.0,
+      "window_width": 256.0,
+      "pixel_spacing": "['0.2148', '0.2148']",
+      "scanning_sequence": "SE",
+      "sequence_name": "",
+      "is_t2": true,
+      "is_sagittal": false,
+      "is_axial": true
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 77.5,
+      "mean_fft_ratio": NaN,
+      "mean_fwhm": NaN,
+      "mean_efc": NaN,
+      "mean_fber": NaN,
+      "blur_score": NaN,
+      "samples_checked": 10,
+      "unreadable_files": 10
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.177587828.9746232501",
+    "patient_id": "638315406",
+    "series_desc": "AI MR Sag T2 frFSE",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 1.0"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "NEX outside accepted range (1.5-999). Value: 1.0"
+      ],
+      "warnings": [
+        "TR outside recommended range (3000-4000ms). Value: 2500.0ms",
+        "TE outside recommended range (100-120ms). Value: 125.116ms",
+        "Gap outside recommended range (0-10%). Value: 20.0%",
+        "Matrix 512 > 320 \u2014 may require resampling"
+      ]
+    },
+    "pixel_gate": {
+      "passed": true,
+      "tier": "Good",
+      "score": NaN,
+      "errors": [],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 2500.0,
+      "TE_ms": 125.116,
+      "slice_thickness_mm": 5.0,
+      "spacing_between_mm": 6.0,
+      "nex": 1.0,
+      "rows": 512,
+      "columns": 512,
+      "window_center": 128.0,
+      "window_width": 256.0,
+      "pixel_spacing": "['0.7324', '0.7324']",
+      "scanning_sequence": "SE",
+      "sequence_name": "",
+      "is_t2": true,
+      "is_sagittal": true,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 516.9,
+      "mean_fft_ratio": NaN,
+      "mean_fwhm": NaN,
+      "mean_efc": NaN,
+      "mean_fber": NaN,
+      "blur_score": NaN,
+      "samples_checked": 10,
+      "unreadable_files": 10
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.1775878288.67",
+    "patient_id": "638315406",
+    "series_desc": "LOCALIZAR  LS",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] TR outside accepted range (2500-4500ms). Value: 700.0ms",
+      "[Metadata] SliceThickness outside accepted range (2.0-6.0mm). Value: 15.0mm",
+      "[Metadata] Gap outside accepted range (0-50%). Value: 66.66666666666666%",
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 0.611111",
+      "[Pixel] Image Quality Below Acceptable Threshold \u2014 composite blur score 7.5/100 (threshold: 40.0)"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "TR outside accepted range (2500-4500ms). Value: 700.0ms",
+        "SliceThickness outside accepted range (2.0-6.0mm). Value: 15.0mm",
+        "Gap outside accepted range (0-50%). Value: 66.66666666666666%",
+        "NEX outside accepted range (1.5-999). Value: 0.611111"
+      ],
+      "warnings": [
+        "TE outside recommended range (100-120ms). Value: 80.423ms",
+        "Matrix 512 > 320 \u2014 may require resampling",
+        "Series description 'localizar  ls' does not indicate T2 sequence"
+      ]
+    },
+    "pixel_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "score": 7.5,
+      "errors": [
+        "Image Quality Below Acceptable Threshold \u2014 composite blur score 7.5/100 (threshold: 40.0)"
+      ],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 700.0,
+      "TE_ms": 80.423,
+      "slice_thickness_mm": 15.0,
+      "spacing_between_mm": 25.0,
+      "nex": 0.611111,
+      "rows": 512,
+      "columns": 512,
+      "window_center": 1186.0,
+      "window_width": 2373.0,
+      "pixel_spacing": "['0.9766', '0.9766']",
+      "scanning_sequence": "SE",
+      "sequence_name": "",
+      "is_t2": false,
+      "is_sagittal": false,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 9.0,
+      "mean_fft_ratio": 0.241,
+      "mean_fwhm": 37.97,
+      "mean_efc": 1.0,
+      "mean_fber": 256.0,
+      "blur_score": 7.5,
+      "samples_checked": 7,
+      "unreadable_files": 0
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.1775878288.69",
+    "patient_id": "638315406",
+    "series_desc": "Sag T2 frFSE",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 1.0",
+      "[Pixel] Image Quality Below Acceptable Threshold \u2014 composite blur score 18.1/100 (threshold: 40.0)"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "NEX outside accepted range (1.5-999). Value: 1.0"
+      ],
+      "warnings": [
+        "TR outside recommended range (3000-4000ms). Value: 2500.0ms",
+        "TE outside recommended range (100-120ms). Value: 125.116ms",
+        "Gap outside recommended range (0-10%). Value: 20.0%",
+        "Matrix 512 > 320 \u2014 may require resampling"
+      ]
+    },
+    "pixel_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "score": 18.1,
+      "errors": [
+        "Image Quality Below Acceptable Threshold \u2014 composite blur score 18.1/100 (threshold: 40.0)"
+      ],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 2500.0,
+      "TE_ms": 125.116,
+      "slice_thickness_mm": 5.0,
+      "spacing_between_mm": 6.0,
+      "nex": 1.0,
+      "rows": 512,
+      "columns": 512,
+      "window_center": 7075.0,
+      "window_width": 14150.0,
+      "pixel_spacing": "['0.7324', '0.7324']",
+      "scanning_sequence": "SE",
+      "sequence_name": "",
+      "is_t2": true,
+      "is_sagittal": true,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 202.4,
+      "mean_fft_ratio": 0.552,
+      "mean_fwhm": 29.17,
+      "mean_efc": 1.0,
+      "mean_fber": 126.2,
+      "blur_score": 18.1,
+      "samples_checked": 9,
+      "unreadable_files": 0
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.1775878288.70",
+    "patient_id": "638315406",
+    "series_desc": "Sag T2 FSE STIR",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] TE outside accepted range (70-140ms). Value: 45.52ms",
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 1.0",
+      "[Pixel] Image Quality Below Acceptable Threshold \u2014 composite blur score 8.5/100 (threshold: 40.0)"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "TE outside accepted range (70-140ms). Value: 45.52ms",
+        "NEX outside accepted range (1.5-999). Value: 1.0"
+      ],
+      "warnings": [
+        "Gap outside recommended range (0-10%). Value: 20.0%",
+        "Matrix 1024 > 320 \u2014 may require resampling",
+        "Series excluded by keyword filter: 'stir'"
+      ]
+    },
+    "pixel_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "score": 8.5,
+      "errors": [
+        "Image Quality Below Acceptable Threshold \u2014 composite blur score 8.5/100 (threshold: 40.0)"
+      ],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 3122.0,
+      "TE_ms": 45.52,
+      "slice_thickness_mm": 5.0,
+      "spacing_between_mm": 6.0,
+      "nex": 1.0,
+      "rows": 1024,
+      "columns": 1024,
+      "window_center": 1951.0,
+      "window_width": 3902.0,
+      "pixel_spacing": "['0.3662', '0.3662']",
+      "scanning_sequence": "['RM', 'IR']",
+      "sequence_name": "",
+      "is_t2": true,
+      "is_sagittal": true,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 10.4,
+      "mean_fft_ratio": 0.296,
+      "mean_fwhm": 42.78,
+      "mean_efc": 1.0,
+      "mean_fber": 135.8,
+      "blur_score": 8.5,
+      "samples_checked": 9,
+      "unreadable_files": 0
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.1775878288.71",
+    "patient_id": "638315406",
+    "series_desc": "Sag T1",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] TR outside accepted range (2500-4500ms). Value: 1850.0ms",
+      "[Metadata] TE outside accepted range (70-140ms). Value: 26.448ms",
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 0.5",
+      "[Pixel] Image Quality Below Acceptable Threshold \u2014 composite blur score 16.1/100 (threshold: 40.0)"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "TR outside accepted range (2500-4500ms). Value: 1850.0ms",
+        "TE outside accepted range (70-140ms). Value: 26.448ms",
+        "NEX outside accepted range (1.5-999). Value: 0.5"
+      ],
+      "warnings": [
+        "Gap outside recommended range (0-10%). Value: 20.0%",
+        "Matrix 512 > 320 \u2014 may require resampling",
+        "Series description 'sag t1' does not indicate T2 sequence"
+      ]
+    },
+    "pixel_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "score": 16.1,
+      "errors": [
+        "Image Quality Below Acceptable Threshold \u2014 composite blur score 16.1/100 (threshold: 40.0)"
+      ],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 1850.0,
+      "TE_ms": 26.448,
+      "slice_thickness_mm": 5.0,
+      "spacing_between_mm": 6.0,
+      "nex": 0.5,
+      "rows": 512,
+      "columns": 512,
+      "window_center": 6562.0,
+      "window_width": 13124.0,
+      "pixel_spacing": "['0.7324', '0.7324']",
+      "scanning_sequence": "['SE', 'IR']",
+      "sequence_name": "",
+      "is_t2": false,
+      "is_sagittal": true,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 100.2,
+      "mean_fft_ratio": 0.535,
+      "mean_fwhm": 34.44,
+      "mean_efc": 1.0,
+      "mean_fber": 95.9,
+      "blur_score": 16.1,
+      "samples_checked": 9,
+      "unreadable_files": 0
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.1775878288.72",
+    "patient_id": "638315406",
+    "series_desc": "Screen Save",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] Missing mandatory DICOM tags: ImagePositionPatient, ImageOrientationPatient, PixelSpacing, SliceLocation, SliceThickness, SpacingBetweenSlices"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Unknown",
+      "errors": [
+        "Missing mandatory DICOM tags: ImagePositionPatient, ImageOrientationPatient, PixelSpacing, SliceLocation, SliceThickness, SpacingBetweenSlices"
+      ],
+      "warnings": [
+        "Matrix 512 > 320 \u2014 may require resampling",
+        "Series excluded by keyword filter: 'screen'",
+        "Series description 'screen save' does not indicate T2 sequence"
+      ]
+    },
+    "pixel_gate": {
+      "passed": true,
+      "tier": "Good",
+      "score": 85.0,
+      "errors": [],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "",
+      "TR_ms": null,
+      "TE_ms": null,
+      "slice_thickness_mm": null,
+      "spacing_between_mm": null,
+      "nex": null,
+      "rows": 512,
+      "columns": 512,
+      "window_center": 418.0,
+      "window_width": 1191.0,
+      "pixel_spacing": "",
+      "scanning_sequence": "",
+      "sequence_name": "",
+      "is_t2": false,
+      "is_sagittal": false,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 8127.1,
+      "mean_fft_ratio": 0.925,
+      "mean_fwhm": 2.39,
+      "mean_efc": 1.0,
+      "mean_fber": 25.6,
+      "blur_score": 85.0,
+      "samples_checked": 3,
+      "unreadable_files": 0
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.1775878288.76",
+    "patient_id": "638315406",
+    "series_desc": "Ax T2 FSE",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 1.0",
+      "[Pixel] Image Quality Below Acceptable Threshold \u2014 composite blur score 5.6/100 (threshold: 40.0)"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "NEX outside accepted range (1.5-999). Value: 1.0"
+      ],
+      "warnings": [
+        "TE outside recommended range (100-120ms). Value: 139.008ms",
+        "Gap outside recommended range (0-10%). Value: 25.0%",
+        "Matrix 1024 > 320 \u2014 may require resampling"
+      ]
+    },
+    "pixel_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "score": 5.6,
+      "errors": [
+        "Image Quality Below Acceptable Threshold \u2014 composite blur score 5.6/100 (threshold: 40.0)"
+      ],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 3000.0,
+      "TE_ms": 139.008,
+      "slice_thickness_mm": 4.0,
+      "spacing_between_mm": 5.0,
+      "nex": 1.0,
+      "rows": 1024,
+      "columns": 1024,
+      "window_center": 3411.0,
+      "window_width": 6823.0,
+      "pixel_spacing": "['0.2148', '0.2148']",
+      "scanning_sequence": "SE",
+      "sequence_name": "",
+      "is_t2": true,
+      "is_sagittal": false,
+      "is_axial": true
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 17.4,
+      "mean_fft_ratio": 0.195,
+      "mean_fwhm": 49.86,
+      "mean_efc": 1.0,
+      "mean_fber": 38.2,
+      "blur_score": 5.6,
+      "samples_checked": 10,
+      "unreadable_files": 0
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.1775878288.77",
+    "patient_id": "638315406",
+    "series_desc": "Screen Save",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] Missing mandatory DICOM tags: ImagePositionPatient, ImageOrientationPatient, PixelSpacing, SliceLocation, SliceThickness, SpacingBetweenSlices"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Unknown",
+      "errors": [
+        "Missing mandatory DICOM tags: ImagePositionPatient, ImageOrientationPatient, PixelSpacing, SliceLocation, SliceThickness, SpacingBetweenSlices"
+      ],
+      "warnings": [
+        "Matrix 512 > 320 \u2014 may require resampling",
+        "Series excluded by keyword filter: 'screen'",
+        "Series description 'screen save' does not indicate T2 sequence"
+      ]
+    },
+    "pixel_gate": {
+      "passed": true,
+      "tier": "Acceptable",
+      "score": 66.7,
+      "errors": [],
+      "warnings": [
+        "Reduced Image Quality \u2014 composite blur score 66.7/100"
+      ]
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "",
+      "TR_ms": null,
+      "TE_ms": null,
+      "slice_thickness_mm": null,
+      "spacing_between_mm": null,
+      "nex": null,
+      "rows": 512,
+      "columns": 512,
+      "window_center": 2588.0,
+      "window_width": 5746.0,
+      "pixel_spacing": "",
+      "scanning_sequence": "",
+      "sequence_name": "",
+      "is_t2": false,
+      "is_sagittal": false,
+      "is_axial": false
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 3566.2,
+      "mean_fft_ratio": 0.869,
+      "mean_fwhm": 10.67,
+      "mean_efc": 1.0,
+      "mean_fber": 122.7,
+      "blur_score": 66.7,
+      "samples_checked": 3,
+      "unreadable_files": 0
+    }
+  },
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1\\1.2.840.113619.2.487.11565861.1810574.30955.1775878288.81",
+    "patient_id": "638315406",
+    "series_desc": "Ax T1 FSE",
+    "modality": "MR",
+    "final_verdict": "BLOCKED",
+    "block_reasons": [
+      "[Metadata] TR outside accepted range (2500-4500ms). Value: 775.0ms",
+      "[Metadata] TE outside accepted range (70-140ms). Value: 8.752ms",
+      "[Metadata] NEX outside accepted range (1.5-999). Value: 1.0",
+      "[Pixel] Image Quality Below Acceptable Threshold \u2014 composite blur score 11.6/100 (threshold: 40.0)"
+    ],
+    "metadata_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "errors": [
+        "TR outside accepted range (2500-4500ms). Value: 775.0ms",
+        "TE outside accepted range (70-140ms). Value: 8.752ms",
+        "NEX outside accepted range (1.5-999). Value: 1.0"
+      ],
+      "warnings": [
+        "Gap outside recommended range (0-10%). Value: 25.0%",
+        "Matrix 512 > 320 \u2014 may require resampling",
+        "Series description 'ax t1 fse' does not indicate T2 sequence"
+      ]
+    },
+    "pixel_gate": {
+      "passed": false,
+      "tier": "Stop",
+      "score": 11.6,
+      "errors": [
+        "Image Quality Below Acceptable Threshold \u2014 composite blur score 11.6/100 (threshold: 40.0)"
+      ],
+      "warnings": []
+    },
+    "dicom_params": {
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 775.0,
+      "TE_ms": 8.752,
+      "slice_thickness_mm": 4.0,
+      "spacing_between_mm": 5.0,
+      "nex": 1.0,
+      "rows": 512,
+      "columns": 512,
+      "window_center": 5408.0,
+      "window_width": 10816.0,
+      "pixel_spacing": "['0.4297', '0.4297']",
+      "scanning_sequence": "SE",
+      "sequence_name": "",
+      "is_t2": false,
+      "is_sagittal": false,
+      "is_axial": true
+    },
+    "pixel_metrics": {
+      "mean_laplacian": 90.7,
+      "mean_fft_ratio": 0.384,
+      "mean_fwhm": 37.79,
+      "mean_efc": 1.0,
+      "mean_fber": 17.3,
+      "blur_score": 11.6,
+      "samples_checked": 10,
+      "unreadable_files": 0
+    }
+  }
+]

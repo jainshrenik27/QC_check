@@ -1,0 +1,186 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# config/qc_config.yaml
+# Central configuration for the DICOM QC Assessment Pipeline
+# ──────────────────────────────────────────────────────────────────────────────
+
+# ---------------------------------------------------------------------------
+# BLUR THRESHOLDS
+# Laplacian variance is the primary metric.
+# Higher value = sharper image.
+# ---------------------------------------------------------------------------
+blur:
+   # laplacian — p10=314.5283  p25=588.1895  p50=979.5894  p75=1640.0302  p90=2893.0461
+  laplacian:
+    good:     979.5894   # p50 — top half of your data
+    moderate: 314.5283    # p10 — bottom 10% is Poor
+
+  # fft_ratio — p10=0.5258  p25=0.5883  p50=0.634  p75=0.7036  p90=0.7686
+  fft_ratio:
+    good:     0.634   # p50 — top half of your data
+    moderate: 0.5258    # p10 — bottom 10% is Poor
+
+  # fwhm — p10=19.4624  p25=24.9977  p50=35.9481  p75=46.298  p90=64.8161
+  fwhm:
+    good:     24.9977   # p25 — bottom quarter is sharp
+    moderate: 46.298    # p75 — above this is Poor
+
+  # efc — p10=1.0  p25=1.0  p50=1.0  p75=1.0  p90=1.0
+  efc:
+    good:     1.0   # p25 — bottom quarter is sharp
+    moderate: 1.0    # p75 — above this is Poor
+
+  # fber — p10=7.798  p25=15.6667  p50=44.5679  p75=127.5055  p90=409.2987
+  fber:
+    good:     44.5679   # p50 — top half of your data
+    moderate: 7.798    # p10 — bottom 10% is Poor
+
+  # norm_gradient — p10=9.4482  p25=17.0384  p50=24.9749  p75=32.4176  p90=39.1371
+  norm_gradient:
+    good:     24.9749   # p50 — top half of your data
+    moderate: 9.4482    # p10 — bottom 10% is Poor
+
+============================================================
+
+Weights recommendation (blur only mode):
+
+  weights:
+    laplacian:      0.35
+    tenengrad:      0.00   # keep disabled for spine MRI
+    fft_ratio:      0.25
+    fwhm:           0.20
+    efc:            0.10
+    fber:           0.05
+    norm_gradient:  0.05
+
+# ---------------------------------------------------------------------------
+# NOISE THRESHOLDS
+# SNR: Signal-to-Noise Ratio (higher = better)
+# sigma: estimated noise std (lower = better)
+# ---------------------------------------------------------------------------
+noise:
+  snr:
+    good:     20.0     # SNR > 20 dB → Good
+    moderate: 10.0     # 10-20 dB   → Moderate
+    poor:      0.0     # < 10 dB    → Poor
+  sigma:
+    good:      5.0     # σ < 5      → Good
+    moderate:  15.0    # 5-15       → Moderate
+    # anything above moderate.sigma is Poor
+  rms_noise:
+    good:      8.0
+    moderate:  20.0
+
+# ---------------------------------------------------------------------------
+# CONTRAST & EXPOSURE THRESHOLDS
+# ---------------------------------------------------------------------------
+contrast:
+  michelson:            # (max-min)/(max+min), range 0-1
+    good:     0.6
+    moderate: 0.3
+    poor:     0.0
+  rms:
+    good:     30.0      # pixel std across image
+    moderate: 15.0
+    poor:      0.0
+  dynamic_range:        # percentile(99) - percentile(1)
+    good:     150.0
+    moderate:  60.0
+    poor:       0.0
+
+exposure:
+  mean_intensity:
+    underexposed_max: 30.0    # mean < 30  → underexposed
+    overexposed_min: 220.0    # mean > 220 → overexposed (for 8-bit scaled)
+  clipping_ratio_max: 0.02    # > 2% of pixels clipped → overexposed flag
+
+# ---------------------------------------------------------------------------
+# QC GRADE BANDS  (composite score 0-100)
+# ---------------------------------------------------------------------------
+qc_grades:
+  A: 80    # score >= 80
+  B: 60    # score >= 60
+  C: 40    # score >= 40
+  D:  0    # score <  40
+
+# Weights for composite QC score
+qc_weights:
+  blur:     0.40
+  noise:    0.35
+  contrast: 0.25
+
+# ---------------------------------------------------------------------------
+# AUGMENTATION SETTINGS
+# ---------------------------------------------------------------------------
+augmentation:
+  blur:
+    gaussian_sigmas: [0.5, 1.0, 1.5, 2.0, 2.5, 3.0]
+    motion_kernels:  [3, 5, 7, 9, 11, 15]
+    motion_angles:   [0, 45, 90, 135]
+  noise:
+    gaussian_stds:   [5, 10, 15, 20, 25]
+    rician_stds:     [5, 10, 15, 20]
+    sp_amounts:      [0.01, 0.02, 0.05]
+  combined:
+    blur_sigma_range: [0.5, 2.0]
+    noise_std_range:  [5, 20]
+    num_combined:     3          # number of combined aug variants per image
+
+  # QC grades to augment (augment C and D aggressively)
+  augment_grades:    ["C", "D"]
+  augment_grade_B:   true        # also augment B images lightly
+
+# ---------------------------------------------------------------------------
+# TRAINING SETTINGS
+# ---------------------------------------------------------------------------
+training:
+  # Oversampling weights by QC grade for DataLoader sampler
+  grade_sample_weights:
+    A: 1.0
+    B: 1.5
+    C: 3.0
+    D: 5.0
+
+  # Loss weights by QC grade (harder images get higher loss weight)
+  grade_loss_weights:
+    A: 1.0
+    B: 1.2
+    C: 1.5
+    D: 2.0
+
+# ---------------------------------------------------------------------------
+# DICOM WINDOWING PRESETS  (window center / width)
+# ---------------------------------------------------------------------------
+windowing:
+  spine_soft_tissue: [50,  350]
+  spine_bone:        [400, 1800]
+  default:           [127, 256]
+
+# ---------------------------------------------------------------------------
+# OUTPUT / STORAGE
+# ---------------------------------------------------------------------------
+output:
+  metrics_csv:    "qc_results/metrics.csv"
+  metrics_db:     "qc_results/qc_metrics.db"
+  report_dir:     "qc_results/reports"
+  augmented_dir:  "augmented_data"
+  log_level:      "INFO"
+
+# ---------------------------------------------------------------------------
+# NEW BLUR METRICS (MRIQC-inspired, calibrated defaults)
+# Run calibrate_thresholds.py after QC to get real values from your data
+# ---------------------------------------------------------------------------
+  fwhm:
+    good:     3.0      # FWHM < 3px  → Good  (lower = sharper)
+    moderate: 7.0      # FWHM < 7px  → Moderate
+
+  efc:
+    good:     0.40     # EFC < 0.40  → Good  (lower = sharper)
+    moderate: 0.65     # EFC < 0.65  → Moderate
+
+  fber:
+    good:     500.0    # FBER > 500  → Good  (higher = better)
+    moderate: 100.0    # FBER > 100  → Moderate
+
+  norm_gradient:
+    good:     15.0     # NG > 15     → Good  (higher = sharper)
+    moderate:  6.0     # NG > 6      → Moderate

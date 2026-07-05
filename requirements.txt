@@ -1,0 +1,31 @@
+#  ─────────────────────────────────────────────────────────────────────────────
+# requirements.txt
+# DICOM Image Quality QC Assessment System
+# ─────────────────────────────────────────────────────────────────────────────
+ 
+# ── Core image processing ─────────────────────────────────────────────────────
+numpy>=1.24.0
+opencv-python-headless>=4.8.0   # cv2 for blur/filter operations
+scipy>=1.11.0                   # signal processing, gaussian_filter, wavelet noise est.
+Pillow>=10.0.0                  # PIL fallback for image reading/saving
+ 
+# ── DICOM ─────────────────────────────────────────────────────────────────────
+pydicom>=2.4.0
+ 
+# ── Configuration ─────────────────────────────────────────────────────────────
+PyYAML>=6.0
+ 
+# ── Data analysis & reporting ─────────────────────────────────────────────────
+pandas>=2.0.0
+matplotlib>=3.7.0               # optional: for visualiser plots
+ 
+# ── Machine Learning (optional — needed only for training/dataset.py) ─────────
+# torch>=2.0.0
+# torchvision>=0.15.0
+ 
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest>=7.4.0
+ 
+# ── Notebook / exploration (optional) ────────────────────────────────────────
+# jupyter>=1.0.0
+# seaborn>=0.12.0

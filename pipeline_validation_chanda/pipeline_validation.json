@@ -1,0 +1,69 @@
+[
+  {
+    "study_path": "Ms. Chanda Devi Soni_MR_Study1\\Ms. Chanda Devi Soni_MR_Study1",
+    "patient_id": "638315406",
+    "series_desc": "AI report",
+    "modality": "MR",
+    "can_run_inference": false,
+    "quality_tier": "Stop",
+    "stop_reason": "Error: TR Outside Accepted Range (2500\u20134500 ms). Value: 1850.0 ms",
+    "dicom_params": {
+      "modality": "MR",
+      "manufacturer": "GE MEDICAL SYSTEMS",
+      "scanner_model": "SIGNA Architect",
+      "body_part": "LSPINE",
+      "TR_ms": 1850.0,
+      "TE_ms": 26.448,
+      "slice_thickness_mm": 5.0,
+      "spacing_between_mm": 6.0,
+      "nex": 0.5,
+      "rows": 3300,
+      "columns": 2550,
+      "window_center": 128.0,
+      "window_width": 256.0,
+      "pixel_spacing": "['0.7324', '0.7324']",
+      "scanning_sequence": "['SE', 'IR']",
+      "sequence_name": "",
+      "mra_type": "2D"
+    },
+    "levels": [
+      {
+        "level": 2,
+        "name": "DICOM Validation",
+        "passed": true,
+        "errors": [],
+        "warnings": [],
+        "info": {
+          "total_files": "155",
+          "readable_files": "19",
+          "missing_tags": "[]",
+          "patient_id": "638315406",
+          "series_desc": "AI MR Ax T2 FSE"
+        }
+      },
+      {
+        "level": 3,
+        "name": "MRI Acquisition Parameter Validation",
+        "passed": false,
+        "errors": [
+          "Error: TR Outside Accepted Range (2500\u20134500 ms). Value: 1850.0 ms",
+          "Error: TE Outside Accepted Range (70\u2013140 ms). Value: 26.448 ms",
+          "Error: NEX Outside Accepted Range (1.5\u2013999 ). Value: 0.5 "
+        ],
+        "warnings": [
+          "Warning: Gap Outside Recommended Range (0\u201310 %). Value: 20.0 %",
+          "Matrix 2550 > 320 \u2014 may require resampling before inference"
+        ],
+        "info": {
+          "TR": "1850.0",
+          "TE": "26.448",
+          "SliceThickness": "5.0",
+          "Gap": "20.0",
+          "NEX": "0.5",
+          "Matrix": "2550",
+          "quality_tier": "Stop"
+        }
+      }
+    ]
+  }
+]

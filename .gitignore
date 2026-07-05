@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# Dataset folders
+Dr Sudhir_LS Spine/
+Ms. Chanda Devi Soni_MR_Study1/
+correct/
+
+
+# Output folders
+qc_results*/
+metadata/
+
+# Misc
+.DS_Store
+
+correct.zip
+# generate_kt_report.py
+get_sample_image.py
+Ms. Chanda Devi Soni_MR_Study1.zip
